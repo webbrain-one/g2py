@@ -1,3 +1,5 @@
+
+
 # G2PY
 
 [![Python Version](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://python.org)
@@ -229,7 +231,7 @@ g2py/
 
 - [Jupyter 使用指南](JUPYTER_GUIDE.md) - 详细的 Jupyter 环境使用说明
 - [API 参考](g2py/plot.py) - 完整的 API 文档
-- [示例集合](examples_updated.py) - 综合示例代码
+- [示例集合](jupyter_examples.py) - 综合示例代码
 
 ## 许可证
 
